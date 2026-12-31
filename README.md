@@ -11,6 +11,6 @@ A free reference for clothing care labels and fibre composition labels:
 
 ## Make the label
 
-**Textile Label Generator** turns fibre percentages and care instructions into a print-ready label and exports PNG, JPG, SVG or PDF at the exact size. Free, no sign-in required, 30 label languages: https://weavelabel.com
+**Textile Label Generator** turns fibre percentages and care instructions into a print-ready label and exports PNG, JPG, SVG or PDF at the exact size. Free, no sign-in required, 30 label languages: https://fibercarelabeler.com
 
 Label content is edited and exported locally in your browser.
